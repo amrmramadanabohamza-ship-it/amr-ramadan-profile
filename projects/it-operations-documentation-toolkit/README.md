@@ -61,7 +61,7 @@ Do not publish response-time promises until they are approved by the organizatio
 
 This public repository contains documentation and empty schemas only. Real inventories, user details, incident narratives, network diagrams, IP addresses, device serial numbers, vendor quotations, and internal procedures must remain in approved private systems. Public visibility is not appropriate for operational records.
 
-See [SECURITY.md](../../../../SECURITY.md) for vulnerability reporting guidance and [docs/security-and-privacy.md](docs/security-and-privacy.md) for the operational baseline.
+See [SECURITY.md](../../../SECURITY.md) for vulnerability reporting guidance and [docs/security-and-privacy.md](docs/security-and-privacy.md) for the operational baseline.
 
 ## 7. Roadmap
 
