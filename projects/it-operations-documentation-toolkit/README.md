@@ -1,0 +1,76 @@
+# IT Operations Documentation Toolkit
+
+**Status:** In progress — foundational documentation and blank templates published  
+**Maintainer:** Amr Ramadan  
+**Focus:** IT service operations, asset governance, incident handling, preventive maintenance, and operational reporting.
+
+## 1. Purpose
+
+A reusable, vendor-neutral toolkit for organizing day-to-day IT operations in small and medium organizations, with an initial emphasis on educational environments. It provides controlled templates and documented workflows for asset inventory, service requests, incidents, maintenance, and operational review.
+
+This repository is a reference toolkit. It is **not** a ticketing system, CMDB, monitoring platform, or security product.
+
+## 2. Design principles
+
+- **Data minimization:** collect only what is necessary to operate and resolve a request.
+- **No secrets:** never store passwords, API keys, tokens, recovery codes, private keys, or connection strings.
+- **No real personal or institutional data in this public repository:** use fictional examples only.
+- **Least privilege:** grant access only to people who need it for their role.
+- **Accountability:** record ownership, status, timestamps, and approvals where appropriate.
+- **Secure disposal:** retain operational records only for an approved period, then securely dispose of them.
+- **Traceability:** document changes and preserve an audit trail in the organization's approved system.
+
+## 3. Toolkit contents
+
+| Path | Purpose |
+|---|---|
+| `templates/asset-register.csv` | Blank IT asset inventory structure |
+| `templates/service-request.csv` | Blank service-request tracking structure |
+| `templates/incident-log.csv` | Blank incident tracking structure |
+| `templates/maintenance-log.csv` | Blank preventive/corrective maintenance structure |
+| `docs/asset-management.md` | Asset lifecycle and inventory procedure |
+| `docs/service-desk-workflow.md` | Request triage, prioritization, escalation, and closure |
+| `docs/incident-management.md` | Incident handling and escalation procedure |
+| `docs/preventive-maintenance.md` | Maintenance planning and evidence |
+| `docs/security-and-privacy.md` | Security baseline and safe handling rules |
+| `docs/operational-metrics.md` | Definitions for operational KPIs |
+
+## 4. Quick start
+
+1. Read [Security and Privacy](docs/security-and-privacy.md) before entering any data.
+2. Download a blank CSV template and open it in a spreadsheet application.
+3. Store operational copies only in an organization-approved private location with access controls.
+4. Replace the example identifiers with organization-approved identifiers; do not use personal identifiers unless necessary and authorized.
+5. Define a record owner, review frequency, and retention period before operational use.
+6. Review metrics monthly and improve the workflow based on evidence.
+
+## 5. Priority model
+
+Use the organization's approved priority matrix. If none exists, the following is a starting point that must be adapted:
+
+| Priority | Example impact | Target handling |
+|---|---|---|
+| P1 — Critical | Broad outage, safety impact, or critical service unavailable | Immediate escalation under local incident procedure |
+| P2 — High | Multiple users or a key business/learning service affected | High-priority queue and frequent updates |
+| P3 — Normal | Individual user or non-critical service affected | Standard queue |
+| P4 — Low | Information, planned change, or minor request | Scheduled handling |
+
+Do not publish response-time promises until they are approved by the organization and resourced.
+
+## 6. Security boundary
+
+This public repository contains documentation and empty schemas only. Real inventories, user details, incident narratives, network diagrams, IP addresses, device serial numbers, vendor quotations, and internal procedures must remain in approved private systems. Public visibility is not appropriate for operational records.
+
+See [SECURITY.md](../../../../SECURITY.md) for vulnerability reporting guidance and [docs/security-and-privacy.md](docs/security-and-privacy.md) for the operational baseline.
+
+## 7. Roadmap
+
+- [x] Publish initial documentation and blank CSV schemas.
+- [ ] Validate templates with a controlled, fictional dataset.
+- [ ] Add a spreadsheet dashboard using synthetic data only.
+- [ ] Add a review checklist and versioned change log.
+- [ ] Consider automation only after access, privacy, backup, and security requirements are approved.
+
+## 8. Disclaimer
+
+Adapt this toolkit to applicable laws, contracts, institutional policies, and security requirements. It does not replace a formal information-security management system, legal advice, vendor guidance, or an organization's approved incident-response plan.
