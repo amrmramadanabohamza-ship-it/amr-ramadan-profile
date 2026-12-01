@@ -1,0 +1,1 @@
+incident_id,detected_at_with_timezone,reported_at_with_timezone,service_category,impact_scope,priority,status,assigned_role,escalated_at,restored_at,closed_at,root_cause_status,follow_up_reference
