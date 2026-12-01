@@ -1,0 +1,634 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Amr Ramadan — IT Manager, Digital Learning Manager, Digital Trainer and Coding Mentor. Explore professional experience, projects and credentials.">
+  <meta name="author" content="Amr Ramadan">
+  <meta name="theme-color" content="#071426">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; script-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests;">
+
+  <title>Amr Ramadan | IT & Digital Learning Manager</title>
+
+  <style>
+    :root {
+      --bg: #071426;
+      --surface: #10243b;
+      --surface2: #142c45;
+      --text: #edf5ff;
+      --muted: #a9bad0;
+      --accent: #42d5e8;
+      --border: rgba(255,255,255,.10);
+      --green: #65d6a2;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(7,20,38,.97);
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav {
+      min-height: 75px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-size: 23px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .brand span,
+    .accent {
+      color: var(--accent);
+    }
+
+    .links {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    .links a {
+      color: var(--muted);
+      font-size: 14px;
+      transition: color .2s;
+    }
+
+    .links a:hover {
+      color: var(--accent);
+    }
+
+    .hero {
+      padding: 115px 0 100px;
+      position: relative;
+    }
+
+    .hero-label {
+      color: var(--accent);
+      font-size: 13px;
+      letter-spacing: 3px;
+      font-weight: bold;
+    }
+
+    h1 {
+      font-size: clamp(40px, 7vw, 76px);
+      line-height: 1.15;
+      margin: 25px 0;
+      letter-spacing: -2px;
+    }
+
+    .hero h2 {
+      color: var(--accent);
+      font-size: clamp(20px, 3vw, 30px);
+      font-weight: 500;
+      margin-bottom: 20px;
+    }
+
+    .hero p,
+    .intro {
+      color: var(--muted);
+      max-width: 760px;
+      font-size: 17px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 32px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      border-radius: 7px;
+      border: 1px solid var(--accent);
+      font-weight: bold;
+      font-size: 14px;
+      transition: .2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .primary {
+      background: var(--accent);
+      color: #071426;
+    }
+
+    section {
+      padding: 80px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .section-title {
+      font-size: 32px;
+      margin-bottom: 28px;
+    }
+
+    .section-title span {
+      color: var(--accent);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 25px;
+      transition: border-color .2s, transform .2s;
+    }
+
+    .card:hover {
+      border-color: var(--accent);
+      transform: translateY(-3px);
+    }
+
+    .card h3 {
+      color: var(--accent);
+      margin-bottom: 12px;
+      font-size: 19px;
+    }
+
+    .card p,
+    .card li {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .card ul {
+      padding-left: 20px;
+      margin-top: 12px;
+    }
+
+    .status {
+      display: inline-block;
+      margin-top: 17px;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .timeline {
+      border-left: 2px solid var(--accent);
+      padding-left: 24px;
+    }
+
+    .timeline .card {
+      margin-bottom: 20px;
+    }
+
+    .date {
+      color: var(--green) !important;
+      font-weight: bold;
+      margin-top: 5px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 11px;
+      margin-top: 25px;
+    }
+
+    .tags span {
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: 30px;
+      padding: 8px 16px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .education {
+      margin-top: 25px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 35px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .footer-links {
+      margin-top: 12px;
+      display: flex;
+      justify-content: center;
+      gap: 22px;
+    }
+
+    .footer-links a {
+      color: var(--accent);
+    }
+
+    @media (max-width: 700px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 75px 0;
+      }
+
+      nav {
+        padding: 15px 0;
+      }
+
+      .links {
+        gap: 13px;
+      }
+
+      .section-title {
+        font-size: 27px;
+      }
+
+      h1 {
+        letter-spacing: -1px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <a class="brand" href="#home">AMR<span>.</span></a>
+
+      <div class="links">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <div class="container hero" id="home">
+    <div class="hero-label">
+      TECHNOLOGY · EDUCATION · INNOVATION
+    </div>
+
+    <h1>
+      Amr Ramadan
+    </h1>
+
+    <h2>
+      IT & Digital Learning Manager
+    </h2>
+
+    <p>
+      IT Manager · Digital Trainer · Coding Mentor.
+      Exploring the intersection of IT management,
+      digital transformation, artificial intelligence,
+      and educational technology.
+    </p>
+
+    <div class="actions">
+      <a class="btn primary" href="#projects">
+        Explore My Work
+      </a>
+
+      <a class="btn" href="https://www.linkedin.com/in/amr-mramadan-662524450"
+         target="_blank" rel="noopener noreferrer">
+        LinkedIn Profile
+      </a>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title">
+        About <span>Me</span>
+      </h2>
+
+      <p class="intro">
+        I am an IT and digital learning professional
+        with experience in educational technology,
+        IT operations, teacher training, institutional
+        technology development, and digital workflows.
+
+        This portfolio documents practical work,
+        technical experiments, professional experience,
+        and continuous learning.
+
+        My focus is on meaningful technology adoption,
+        effective digital learning, and practical innovation.
+      </p>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="container">
+      <h2 class="section-title">
+        Professional <span>Experience</span>
+      </h2>
+
+      <div class="timeline">
+
+        <div class="card">
+          <h3>IT Manager</h3>
+          <p>
+            Future Academy for Science and Technology
+            · Mansoura, Egypt
+          </p>
+          <p class="date">2024 – Present</p>
+        </div>
+
+        <div class="card">
+          <h3>
+            Government E-Tendering & Procurement Coordinator
+          </h3>
+          <p>
+            Khayrat Muscat Trading Company · Oman
+          </p>
+          <p class="date">2021 – 2023</p>
+        </div>
+
+        <div class="card">
+          <h3>Technology Development Department</h3>
+          <p>
+            Manar Al-Elm Private Schools · Dekernes, Egypt
+          </p>
+          <p class="date">2011 – 2020</p>
+
+          <ul>
+            <li>Computer and interactive smart-board maintenance.</li>
+            <li>Teacher training on interactive boards and ActivInspire.</li>
+            <li>Examination control and grade recording.</li>
+            <li>Responsibility for Manahil Al-Maarefa Hall.</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title">
+        Projects & <span>Roadmap</span>
+      </h2>
+
+      <p class="intro">
+        A selection of proposed practical projects.
+        Each project will be updated when implementation
+        and supporting evidence are available.
+      </p>
+
+      <div class="grid">
+
+        <article class="card">
+          <h3>IT Operations Documentation Toolkit</h3>
+          <p>
+            Reusable templates for IT service requests,
+            asset records, incident logs, and operational
+            procedures.
+          </p>
+          <div class="status">PLANNED</div>
+        </article>
+
+        <article class="card">
+          <h3>Educational Technology Resource Hub</h3>
+          <p>
+            A documented collection of practical
+            digital-learning guides and classroom workflows.
+          </p>
+          <div class="status">PLANNED</div>
+        </article>
+
+        <article class="card">
+          <h3>Microsoft Foundry Agent Learning Lab</h3>
+          <p>
+            A scoped learning exercise exploring AI agent
+            setup, behavior, and documentation.
+          </p>
+          <div class="status">PLANNED</div>
+        </article>
+
+        <article class="card">
+          <h3>Workflow Automation Demonstrator</h3>
+          <p>
+            A practical automation experiment using
+            sample data and documented workflows.
+          </p>
+          <div class="status">PLANNED</div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION AND CREDENTIALS -->
+  <section id="credentials">
+    <div class="container">
+      <h2 class="section-title">
+        Education & <span>Credentials</span>
+      </h2>
+
+      <div class="grid">
+
+        <div class="card">
+          <h3>Education</h3>
+          <p>
+            Bachelor's Degree in Management Information
+            Systems (MIS)
+          </p>
+          <p>
+            Delta University for Science and Technology
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Professional Credentials & Highlights</h3>
+          <ul>
+            <li>
+              Microsoft Applied Skills — Get started
+              developing agents in Microsoft Foundry
+              (November 15, 2026).
+            </li>
+            <li>
+              Canva Design School — AI Essentials 2026.
+            </li>
+            <li>
+              Canva Design School — AI in the Classroom.
+            </li>
+            <li>
+              Microsoft Imagine Cup 2009 — Finalist.
+            </li>
+            <li>
+              University Hackathon — Participant.
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="card education">
+        <h3>Professional Development</h3>
+        <p>
+          Continuous learning through technical exploration,
+          professional training, and practical projects.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title">
+        Learning & <span>Development</span>
+      </h2>
+
+      <p class="intro">
+        Areas of ongoing learning and professional development.
+        These areas do not imply advanced professional experience
+        in every subject.
+      </p>
+
+      <div class="tags">
+        <span>Artificial Intelligence</span>
+        <span>Generative AI</span>
+        <span>AI Agents</span>
+        <span>Microsoft Foundry</span>
+        <span>Cloud Computing</span>
+        <span>Cybersecurity</span>
+        <span>DevOps</span>
+        <span>Automation</span>
+        <span>IBM Z</span>
+        <span>AI-Assisted Development</span>
+        <span>Digital Learning</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title">
+        Let's <span>Connect</span>
+      </h2>
+
+      <p class="intro">
+        For professional connections,
+        knowledge sharing, and collaboration.
+      </p>
+
+      <div class="actions">
+        <a class="btn primary"
+           href="https://www.linkedin.com/in/amr-mramadan-662524450"
+           target="_blank" rel="noopener noreferrer">
+          LinkedIn
+        </a>
+
+        <a class="btn"
+           href="https://github.com/amrramadanabohamza-ship-it"
+           target="_blank" rel="noopener noreferrer">
+          GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <p>
+      © 2026 Amr Ramadan. All rights reserved.
+    </p>
+
+    <p>
+      Continuous Learning. Practical Innovation.
+      Meaningful Digital Impact.
+    </p>
+
+    <div class="footer-links">
+      <a href="https://github.com/amrramadanabohamza-ship-it"
+         target="_blank" rel="noopener noreferrer">
+        GitHub
+      </a>
+
+      <a href="https://www.linkedin.com/in/amr-mramadan-662524450"
+         target="_blank" rel="noopener noreferrer">
+        LinkedIn
+      </a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
