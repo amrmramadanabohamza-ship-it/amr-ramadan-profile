@@ -33,6 +33,7 @@ This repository is a reference toolkit. It is **not** a ticketing system, CMDB, 
 | `docs/incident-management.md` | Incident handling and escalation procedure |
 | `docs/preventive-maintenance.md` | Maintenance planning and evidence |
 | `docs/security-and-privacy.md` | Security baseline and safe handling rules |
+| `docs/github-repository-security-checklist.md` | GitHub account, repository, and branch-protection configuration checklist |
 | `docs/operational-metrics.md` | Definitions for operational KPIs |
 
 ## 4. Quick start
@@ -61,7 +62,9 @@ Do not publish response-time promises until they are approved by the organizatio
 
 This public repository contains documentation and empty schemas only. Real inventories, user details, incident narratives, network diagrams, IP addresses, device serial numbers, vendor quotations, and internal procedures must remain in approved private systems. Public visibility is not appropriate for operational records.
 
-See [SECURITY.md](../../../SECURITY.md) for vulnerability reporting guidance and [docs/security-and-privacy.md](docs/security-and-privacy.md) for the operational baseline.
+See [SECURITY.md](../../../SECURITY.md), [Security and Privacy](docs/security-and-privacy.md), and the [GitHub Repository Security Configuration Checklist](docs/github-repository-security-checklist.md).
+
+The checklist is guidance, not proof that GitHub security features have been enabled. Verify each setting in the live GitHub interface.
 
 ## 7. Roadmap
 
