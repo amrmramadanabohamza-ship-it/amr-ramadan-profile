@@ -9,6 +9,7 @@ A curated portfolio for documenting practical work, technical experiments, learn
 ## Professional Background
 
 - **Current role:** IT Manager — Future Academy for Science and Technology, Mansoura, Egypt (2024–Present).
+- **Previous experience:** Technology Development Department — Manar Al-Elm Private Schools, Dekernes, Egypt (2011–2020).
 - **Previous role:** Government E-Tendering & Procurement Coordinator — Khayrat Muscat Trading Company, Oman (2021–2023).
 - **Education:** Bachelor's Degree in Management Information Systems (MIS), Delta University for Science and Technology.
 
