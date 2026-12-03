@@ -2,6 +2,16 @@
 
 All notable project changes are documented here.
 
+## [0.2.0] — 2026-12-04
+
+### Added
+- Excel workbook guide covering the dashboard, registers, validation, and safe-use requirements.
+- Structural verification notes for the seven-sheet workbook and its four register tables.
+
+### Security
+- Reiterated that only synthetic examples belong in this public repository.
+- Documented spreadsheet formula-injection precautions and the need to store real operational copies in approved private systems.
+
 ## [0.1.0] — 2026-12-02
 
 ### Added
