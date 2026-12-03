@@ -35,6 +35,7 @@ This repository is a reference toolkit. It is **not** a ticketing system, CMDB, 
 | `docs/security-and-privacy.md` | Security baseline and safe handling rules |
 | `docs/github-repository-security-checklist.md` | GitHub account, repository, and branch-protection configuration checklist |
 | `docs/operational-metrics.md` | Definitions for operational KPIs |
+| `docs/excel-workbook-guide.md` | Excel workbook structure, usage, validation, and safe-use guidance |
 
 ## 4. Quick start
 
