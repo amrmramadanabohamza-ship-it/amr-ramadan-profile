@@ -38,6 +38,7 @@ This repository is a reference toolkit. It is **not** a ticketing system, CMDB, 
 | `docs/operational-metrics.md` | Definitions for operational KPIs |
 | `docs/excel-workbook-guide.md` | Excel workbook structure, usage, validation, and safe-use guidance |
 | `docs/v0.3-validation-report.md` | Structural validation and user acceptance results for workbook v0.3 |
+| `docs/operational-readiness-checklist.md` | Approval gates for privacy, access, storage, backup, retention, workflow, and incident response |
 
 ## 4. Excel workbooks
 
@@ -89,6 +90,7 @@ See [SECURITY.md](../../../SECURITY.md), [Security and Privacy](docs/security-an
 - [x] Create, recalculate, and structurally validate workbook v0.3.
 - [x] Upload v0.3 to the project directory and verify its GitHub file entry.
 - [x] Complete user acceptance testing for v0.3 based on reported results.
+- [x] Create an operational-readiness checklist defining the approval gates.
 - [ ] Complete institutional privacy, access-control, backup, retention, and operational review before using real institutional data.
 - [ ] Consider automation only after access, privacy, backup, and security requirements are approved.
 
