@@ -30,9 +30,10 @@ A curated portfolio for documenting practical work, technical experiments, learn
 A practical, vendor-neutral toolkit for IT asset records, service requests, incident handling, preventive maintenance, and operational reporting.
 
 - [Open project documentation](projects/it-operations-documentation-toolkit/README.md)
-- [Download the Excel workbook v0.2](https://raw.githubusercontent.com/amrmramadanabohamza-ship-it/amr-ramadan-profile/main/projects/it-operations-documentation-toolkit/IT_Operations_Toolkit_v0.2.xlsx)
+- [Download the Excel workbook v0.3](https://raw.githubusercontent.com/amrmramadanabohamza-ship-it/amr-ramadan-profile/main/projects/it-operations-documentation-toolkit/IT_Operations_Toolkit_v0.3.xlsx)
+- [View workbook v0.3 on GitHub](projects/it-operations-documentation-toolkit/IT_Operations_Toolkit_v0.3.xlsx)
 
-The workbook uses fictional demonstration data only. This project is in progress; the workbook and templates require local validation before operational adoption.
+The workbook uses fictional demonstration data only. Version 0.3 has passed local structural and formula-recalculation checks; it still requires user acceptance testing and institutional review before operational adoption.
 
 ## Project Status
 
