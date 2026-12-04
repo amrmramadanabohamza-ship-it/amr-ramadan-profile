@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.3.3] — 2026-12-04
+
+### Added
+- Added a Future Academy pilot workspace with a platform-neutral deployment blueprint.
+- Added a proposed data dictionary, field-minimization rules, and provisional classification labels.
+- Added a proposed role-based access model and explicit storage-platform decision gates.
+- Added synthetic-data pilot scenarios and UAT / production acceptance criteria.
+
+### Scope and limitations
+- Documentation only; no academy records, credentials, or private operational details were added.
+- The academy's approved storage platform, identity provider, access approvers, data classification, backup, and retention policies remain unconfirmed.
+- Production use remains NO-GO until institutional approvals and control evidence are recorded.
+
 ## [0.3.2] — 2026-12-04
 
 ### Added
