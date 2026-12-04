@@ -1,8 +1,9 @@
 # Excel Workbook Guide — IT Operations Toolkit
 
-**Workbook:** `IT_Operations_Toolkit_v0.2.xlsx`  
-**Version:** 0.2  
-**Status:** Prepared for controlled demonstration; not approved as a production record system.
+**Current workbook:** `IT_Operations_Toolkit_v0.2.xlsx`  
+**Current version:** 0.2  
+**Status:** Published as a controlled demonstration; not approved as a production record system.  
+**Next planned version:** 0.3 (under development; not yet released).
 
 ## Purpose
 
@@ -45,11 +46,13 @@ Treat imported text as untrusted. Do not paste unreviewed external content into 
 
 ## Validation status
 
-The workbook structure was checked for the expected seven worksheets, four structured register tables, and dropdown validations. This is a structural check only; it is not a security audit, penetration test, or formal operational acceptance test.
+The workbook structure was checked for the expected seven worksheets, four structured register tables, and dropdown validations. This is a structural check only; formulas have not yet been confirmed through a full Excel/LibreOffice recalculation and scenario-based operational test. It is not a security audit, penetration test, or formal operational acceptance test.
 
-## Next steps
+## Planned v0.3 validation and improvements
 
-- Upload the workbook to this project folder only after confirming it contains no real or confidential data.
-- Open it in Microsoft Excel or LibreOffice and check that formulas and the chart recalculate correctly.
-- Test a copy with fictional records before adopting it for operational use.
-- Record any approved changes in `CHANGELOG.md`.
+- Open a working copy in Microsoft Excel or LibreOffice and confirm formulas and chart recalculation.
+- Test fictional scenarios for new, in-progress, resolved, and closed service requests; incidents; assets under repair; and due/overdue maintenance.
+- Check blank dates, invalid status values, duplicate IDs, and records outside the configured table range.
+- Review dashboard definitions and add average first-response and closure-time metrics only where the required timestamps are consistently captured.
+- Add a monthly reporting view using aggregated data and clearly documented exclusions.
+- Record only verified changes in `CHANGELOG.md`; do not label v0.3 released until workbook and documentation checks pass.
