@@ -1,6 +1,6 @@
 # IT Operations Documentation Toolkit
 
-**Status:** In progress — foundational documentation and blank templates published  
+**Status:** In progress — documentation, templates, and Excel workbook published  
 **Maintainer:** Amr Ramadan  
 **Focus:** IT service operations, asset governance, incident handling, preventive maintenance, and operational reporting.
 
@@ -37,7 +37,17 @@ This repository is a reference toolkit. It is **not** a ticketing system, CMDB, 
 | `docs/operational-metrics.md` | Definitions for operational KPIs |
 | `docs/excel-workbook-guide.md` | Excel workbook structure, usage, validation, and safe-use guidance |
 
-## 4. Quick start
+## 4. Excel workbook
+
+The starter Excel workbook is available here:
+
+- **[Download IT Operations Toolkit v0.2 (Excel)](https://raw.githubusercontent.com/amrmramadanabohamza-ship-it/amr-ramadan-profile/main/projects/it-operations-documentation-toolkit/IT_Operations_Toolkit_v0.2.xlsx)**
+- [View workbook file on GitHub](../it-operations-documentation-toolkit/IT_Operations_Toolkit_v0.2.xlsx)
+- [Read the workbook guide](docs/excel-workbook-guide.md)
+
+The workbook contains fictional demonstration records only. It is a starter tracking aid, not a production ticketing system or secure database. Review the guide and security boundary before adapting it.
+
+## 5. Quick start
 
 1. Read [Security and Privacy](docs/security-and-privacy.md) before entering any data.
 2. Download a blank CSV template and open it in a spreadsheet application.
@@ -46,7 +56,7 @@ This repository is a reference toolkit. It is **not** a ticketing system, CMDB, 
 5. Define a record owner, review frequency, and retention period before operational use.
 6. Review metrics monthly and improve the workflow based on evidence.
 
-## 5. Priority model
+## 6. Priority model
 
 Use the organization's approved priority matrix. If none exists, the following is a starting point that must be adapted:
 
@@ -59,7 +69,7 @@ Use the organization's approved priority matrix. If none exists, the following i
 
 Do not publish response-time promises until they are approved by the organization and resourced.
 
-## 6. Security boundary
+## 7. Security boundary
 
 This public repository contains documentation and empty schemas only. Real inventories, user details, incident narratives, network diagrams, IP addresses, device serial numbers, vendor quotations, and internal procedures must remain in approved private systems. Public visibility is not appropriate for operational records.
 
@@ -67,14 +77,14 @@ See [SECURITY.md](../../../SECURITY.md), [Security and Privacy](docs/security-an
 
 The checklist is guidance, not proof that GitHub security features have been enabled. Verify each setting in the live GitHub interface.
 
-## 7. Roadmap
+## 8. Roadmap
 
 - [x] Publish initial documentation and blank CSV schemas.
-- [ ] Validate templates with a controlled, fictional dataset.
-- [ ] Add a spreadsheet dashboard using synthetic data only.
+- [x] Publish the Excel starter workbook with synthetic demonstration data.
+- [ ] Validate templates and workbook formulas with a controlled, fictional dataset.
 - [ ] Add a review checklist and versioned change log.
 - [ ] Consider automation only after access, privacy, backup, and security requirements are approved.
 
-## 8. Disclaimer
+## 9. Disclaimer
 
 Adapt this toolkit to applicable laws, contracts, institutional policies, and security requirements. It does not replace a formal information-security management system, legal advice, vendor guidance, or an organization's approved incident-response plan.
