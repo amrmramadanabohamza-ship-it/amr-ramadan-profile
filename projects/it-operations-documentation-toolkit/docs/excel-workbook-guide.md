@@ -1,9 +1,9 @@
 # Excel Workbook Guide — IT Operations Toolkit
 
-**Published workbook:** `IT_Operations_Toolkit_v0.2.xlsx`  
-**Candidate workbook:** `IT_Operations_Toolkit_v0.3.xlsx`  
-**Candidate status:** Created, structurally checked, and recalculated locally; awaiting upload to GitHub and user acceptance.  
-**Production status:** Not approved as a production record system.
+**Published workbook:** `IT_Operations_Toolkit_v0.3.xlsx`  
+**Previous version:** `IT_Operations_Toolkit_v0.2.xlsx`  
+**UAT status:** Accepted by the user on 2026-12-04; see the [v0.3 validation and UAT report](v0.3-validation-report.md).  
+**Production status:** Not approved as a production record system; institutional operational approval remains separate.
 
 ## Purpose
 
@@ -21,7 +21,7 @@ The workbook provides a starter dashboard and structured registers for IT assets
 | `Lists` | Controlled values used by dropdowns |
 | `Read Me` | Usage guidance and security limitations |
 
-## v0.3 candidate improvements
+## v0.3 features
 
 - Ten dashboard indicators for asset, request, incident, and maintenance records.
 - Request-status breakdown and a bar chart.
@@ -33,24 +33,13 @@ The workbook provides a starter dashboard and structured registers for IT assets
 
 The registers are configured for rows 5–504. If expanding the workbook beyond that range, update tables, validations, formulas, and tests together.
 
-## v0.3 local validation
+## Validation and user acceptance
 
-The candidate was opened and saved through LibreOffice to force formula recalculation. A subsequent read-only inspection confirmed:
+Structural checks confirmed seven worksheets, four structured tables, nine dropdown validation rules, and one dashboard chart. Dashboard formula outputs were recalculated and checked against the fictional demonstration records.
 
-- Seven expected worksheets.
-- Four structured register tables.
-- Nine dropdown validation rules.
-- One dashboard chart.
-- Dashboard cached values matched the nine fictional demonstration records:
-  - 2 assets (1 in service, 1 in repair).
-  - 3 requests (2 open, 1 resolved/closed).
-  - 2 incidents (1 still open/investigating).
-  - 2 maintenance tasks due/overdue.
-- Request-status chart source counts matched the demonstration request records.
+The user completed eight UAT test groups and reported passing results for workbook opening, Dashboard, Assets, Incidents, Maintenance, Lists, and Read Me. The Service Requests test initially found a failure when adding a new request; the user later confirmed that the issue was fixed and the add operation now works. Defect UAT-DEF-004 is therefore recorded as closed based on user confirmation; an independent technical reproduction of the fix was not performed.
 
-This is a structural and formula-recalculation check using a fictional dataset. It does not establish visual rendering consistency across all Excel versions, full business-process correctness, security certification, or production readiness. The candidate still requires a human review in the target spreadsheet application.
-
-See [v0.3 Validation Report](v0.3-validation-report.md).
+See [v0.3 Validation and UAT Report](v0.3-validation-report.md).
 
 ## Safe-use requirements
 
@@ -71,6 +60,6 @@ Average first-response and closure-time metrics are not calculated in v0.3. Alth
 
 Maintenance overdue status is manually selected; the workbook does not automatically calculate it from the due date.
 
-## Release gate
+## Operational release gate
 
-The v0.3 candidate must be uploaded and verified on GitHub, visually reviewed by the user, and accepted for its intended use before it is described as the current published version. Institutional operational use requires separate policy, privacy, access-control, backup, retention, and process review.
+UAT acceptance confirms that the user-tested workbook functions passed the reported acceptance checks. Before using real institutional records, obtain separate approval for privacy, access control, backup, retention, record ownership, and operating procedures. Keep all operational copies in approved private storage.
