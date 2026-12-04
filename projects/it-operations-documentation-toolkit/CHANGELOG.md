@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.3.0-candidate] — 2026-12-04
+
+### Added
+- Created a v0.3 Excel candidate with an expanded operational dashboard, four structured registers, nine dropdown validations, conditional formatting, and a request-status chart.
+- Added fictional scenario records for assets, service requests, incidents, and maintenance.
+- Added a dedicated v0.3 validation report.
+
+### Verified
+- Confirmed seven worksheets, four tables, nine dropdown validation rules, and one dashboard chart.
+- Recalculated formulas through LibreOffice and inspected cached dashboard values against the fictional demo records.
+
+### Pending
+- Upload the workbook binary to GitHub and verify the published file and download URL.
+- Complete user visual review and acceptance.
+- Do not treat this candidate as production-ready.
+
 ## [0.2.3] — 2026-12-04
 
 ### Corrected
