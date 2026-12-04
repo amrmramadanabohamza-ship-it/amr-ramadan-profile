@@ -1,20 +1,25 @@
 # Changelog
 
-## [0.3.0-candidate] — 2026-12-04
+## [0.3.0] — 2026-12-04
+
+### Published
+- Published `IT_Operations_Toolkit_v0.3.xlsx` in the project directory and verified its GitHub file entry and download URL.
+- Updated the project README and portfolio-level README to identify v0.3 as the latest published workbook.
 
 ### Added
-- Created a v0.3 Excel candidate with an expanded operational dashboard, four structured registers, nine dropdown validations, conditional formatting, and a request-status chart.
-- Added fictional scenario records for assets, service requests, incidents, and maintenance.
-- Added a dedicated v0.3 validation report.
+- Expanded operational dashboard with ten indicators.
+- Four structured registers, nine dropdown validations, conditional formatting, and a request-status chart.
+- Fictional demonstration records for assets, service requests, incidents, and maintenance.
+- Dedicated v0.3 validation report.
 
 ### Verified
 - Confirmed seven worksheets, four tables, nine dropdown validation rules, and one dashboard chart.
 - Recalculated formulas through LibreOffice and inspected cached dashboard values against the fictional demo records.
 
-### Pending
-- Upload the workbook binary to GitHub and verify the published file and download URL.
-- Complete user visual review and acceptance.
-- Do not treat this candidate as production-ready.
+### Remaining limitations
+- User acceptance testing and institutional review remain pending.
+- No cross-version visual rendering test, security audit, or penetration test has been performed.
+- Do not treat this workbook as production-ready without local review and approval.
 
 ## [0.2.3] — 2026-12-04
 
@@ -25,9 +30,9 @@
 - Updated the roadmap to distinguish completed repository controls from pending workbook validation.
 
 ### Documentation
-- Clarified that v0.3 is planned and not yet released.
+- At the time of this entry, v0.3 was still a local candidate; its subsequent publication is recorded in v0.3.0 above.
 - Expanded KPI definitions for average first-response time and average closure time, including measurement safeguards.
-- Clarified that full Excel/LibreOffice recalculation and scenario-based testing are still pending.
+- Clarified that full Excel/LibreOffice recalculation and scenario-based testing were still pending at that point.
 
 ## [0.2.2] — 2026-12-04
 
