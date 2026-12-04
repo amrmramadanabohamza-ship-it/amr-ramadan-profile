@@ -34,6 +34,8 @@ This repository is a reference toolkit. It is **not** a ticketing system, CMDB, 
 | `docs/preventive-maintenance.md` | Maintenance planning and evidence |
 | `docs/security-and-privacy.md` | Security baseline and safe handling rules |
 | `docs/github-repository-security-checklist.md` | GitHub account, repository, and branch-protection configuration checklist |
+| `docs/repository-security-review.md` | Read-only review of live repository security configuration and findings |
+| `docs/access-control-and-change-management.md` | Access model, direct-update workflow, and change-control procedure |
 | `docs/operational-metrics.md` | Definitions for operational KPIs |
 | `docs/excel-workbook-guide.md` | Excel workbook structure, usage, validation, and safe-use guidance |
 
@@ -75,13 +77,16 @@ This public repository contains documentation and empty schemas only. Real inven
 
 See [SECURITY.md](../../../SECURITY.md), [Security and Privacy](docs/security-and-privacy.md), and the [GitHub Repository Security Configuration Checklist](docs/github-repository-security-checklist.md).
 
-The checklist is guidance, not proof that GitHub security features have been enabled. Verify each setting in the live GitHub interface.
+The checklist is guidance, not proof that GitHub security features have been enabled. The latest read-only review found that the `Protect Main Branch` ruleset exists but its enforcement is currently `disabled`; it must be switched to **Active** in GitHub Settings before branch protection can be claimed. The review also found two workbook paths referencing the same file content; no duplicate was deleted. See [Repository Security Review](docs/repository-security-review.md) and [Access Control and Change Management](docs/access-control-and-change-management.md).
 
 ## 8. Roadmap
 
 - [x] Publish initial documentation and blank CSV schemas.
 - [x] Publish the Excel starter workbook with synthetic demonstration data.
 - [ ] Validate templates and workbook formulas with a controlled, fictional dataset.
+- [x] Add repository security review and access/change-management procedures.
+- [ ] Activate the default-branch ruleset in GitHub and verify the live state.
+- [ ] Resolve the duplicate workbook filename after confirming the canonical path.
 - [ ] Add a review checklist and versioned change log.
 - [ ] Consider automation only after access, privacy, backup, and security requirements are approved.
 
