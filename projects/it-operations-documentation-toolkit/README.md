@@ -42,7 +42,7 @@ This repository is a reference toolkit. It is **not** a ticketing system, CMDB, 
 The starter Excel workbook is available here:
 
 - **[Download IT Operations Toolkit v0.2 (Excel)](https://raw.githubusercontent.com/amrmramadanabohamza-ship-it/amr-ramadan-profile/main/projects/it-operations-documentation-toolkit/IT_Operations_Toolkit_v0.2.xlsx)**
-- [View workbook file on GitHub](../it-operations-documentation-toolkit/IT_Operations_Toolkit_v0.2.xlsx)
+- [View workbook file on GitHub](https://github.com/amrmramadanabohamza-ship-it/amr-ramadan-profile/blob/main/projects/it-operations-documentation-toolkit/IT_Operations_Toolkit_v0.2.xlsx)
 - [Read the workbook guide](docs/excel-workbook-guide.md)
 
 The workbook contains fictional demonstration records only. It is a starter tracking aid, not a production ticketing system or secure database. Review the guide and security boundary before adapting it.
