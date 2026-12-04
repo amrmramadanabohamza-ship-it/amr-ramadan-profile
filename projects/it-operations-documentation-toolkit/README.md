@@ -39,6 +39,11 @@ This repository is a reference toolkit. It is **not** a ticketing system, CMDB, 
 | `docs/excel-workbook-guide.md` | Excel workbook structure, usage, validation, and safe-use guidance |
 | `docs/v0.3-validation-report.md` | Structural validation and user acceptance results for workbook v0.3 |
 | `docs/operational-readiness-checklist.md` | Approval gates for privacy, access, storage, backup, retention, workflow, and incident response |
+| `academy-pilot/README.md` | Academy-specific pilot workspace, design, and release status |
+| `academy-pilot/deployment-blueprint.md` | Platform-neutral academy deployment architecture |
+| `academy-pilot/data-dictionary.md` | Proposed data fields, classification, and minimization rules |
+| `academy-pilot/access-and-storage-model.md` | Provisional access roles and storage decision gates |
+| `academy-pilot/pilot-and-uat-plan.md` | Academy pilot test scenarios and production acceptance criteria |
 
 ## 4. Excel workbooks
 
@@ -91,6 +96,9 @@ See [SECURITY.md](../../../SECURITY.md), [Security and Privacy](docs/security-an
 - [x] Upload v0.3 to the project directory and verify its GitHub file entry.
 - [x] Complete user acceptance testing for v0.3 based on reported results.
 - [x] Create an operational-readiness checklist defining the approval gates.
+- [x] Draft an academy-specific, platform-neutral pilot blueprint and synthetic-data governance model.
+- [ ] Confirm the academy's approved storage platform, identity controls, data owners, retention, backup, and access approvers.
+- [ ] Create and validate a separate academy pilot workbook using synthetic data only.
 - [ ] Complete institutional privacy, access-control, backup, retention, and operational review before using real institutional data.
 - [ ] Consider automation only after access, privacy, backup, and security requirements are approved.
 
