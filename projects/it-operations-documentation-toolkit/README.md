@@ -1,6 +1,6 @@
 # IT Operations Documentation Toolkit
 
-**Status:** In progress — documentation and templates published; Excel v0.2 published; v0.3 candidate validated locally and awaiting repository upload.  
+**Status:** In progress — documentation, templates, and Excel workbook v0.2 and v0.3 are published; v0.3 has passed local structural and formula-recalculation checks. User acceptance testing and institutional review remain pending.  
 **Maintainer:** Amr Ramadan  
 **Focus:** IT service operations, asset governance, incident handling, preventive maintenance, and operational reporting.
 
@@ -37,17 +37,19 @@ This repository is a reference toolkit. It is **not** a ticketing system, CMDB, 
 | `docs/access-control-and-change-management.md` | Access model, direct-update workflow, and change-control procedure |
 | `docs/operational-metrics.md` | Definitions for operational KPIs |
 | `docs/excel-workbook-guide.md` | Excel workbook structure, usage, validation, and safe-use guidance |
-| `docs/v0.3-validation-report.md` | Local structural and formula-recalculation test results for the v0.3 candidate |
+| `docs/v0.3-validation-report.md` | Structural and formula-recalculation test results for workbook v0.3 |
 
-## 4. Excel workbook
+## 4. Excel workbooks
 
-The currently published workbook remains **v0.2** until the v0.3 candidate is uploaded and verified on GitHub:
+The latest published workbook is **v0.3**:
 
-- **[Download IT Operations Toolkit v0.2 (Excel)](https://raw.githubusercontent.com/amrmramadanabohamza-ship-it/amr-ramadan-profile/main/projects/it-operations-documentation-toolkit/IT_Operations_Toolkit_v0.2.xlsx)**
-- [View workbook file on GitHub](https://github.com/amrmramadanabohamza-ship-it/amr-ramadan-profile/blob/main/projects/it-operations-documentation-toolkit/IT_Operations_Toolkit_v0.2.xlsx)
+- **[Download IT Operations Toolkit v0.3 (Excel)](https://raw.githubusercontent.com/amrmramadanabohamza-ship-it/amr-ramadan-profile/main/projects/it-operations-documentation-toolkit/IT_Operations_Toolkit_v0.3.xlsx)**
+- [View workbook v0.3 on GitHub](https://github.com/amrmramadanabohamza-ship-it/amr-ramadan-profile/blob/main/projects/it-operations-documentation-toolkit/IT_Operations_Toolkit_v0.3.xlsx)
+- [Download the previous workbook v0.2](https://raw.githubusercontent.com/amrmramadanabohamza-ship-it/amr-ramadan-profile/main/projects/it-operations-documentation-toolkit/IT_Operations_Toolkit_v0.2.xlsx)
 - [Read the workbook guide](docs/excel-workbook-guide.md)
+- [Read the v0.3 validation report](docs/v0.3-validation-report.md)
 
-The v0.3 candidate has been created and recalculated locally using LibreOffice. It contains fictional demonstration records only. It is not yet the repository's published workbook; see the [v0.3 validation report](docs/v0.3-validation-report.md).
+Version 0.3 contains fictional demonstration records only. Its workbook structure and dashboard formula outputs were checked locally after recalculation with LibreOffice. These checks do not constitute cross-version visual testing, a security audit, penetration testing, or institutional acceptance. Do not use it with real operational data until it has been reviewed and approved for the intended environment.
 
 ## 5. Quick start
 
@@ -77,7 +79,7 @@ This public repository contains documentation, blank schemas, and fictional work
 
 The `Protect Main Branch` ruleset is verified as **Active** on the default branch. Its configured rules prevent branch deletion and non-fast-forward updates (force pushes). It does not require pull requests, so direct commits to `main` remain possible. This is a limited branch-protection configuration, not a full security audit.
 
-The duplicate workbook filename `IT_Operations_Toolkit_v0.2 (1).xlsx` was verified identical to the canonical workbook and deleted; the canonical `IT_Operations_Toolkit_v0.2.xlsx` remains.
+The duplicate workbook filename `IT_Operations_Toolkit_v0.2 (1).xlsx` was verified identical to the canonical workbook and deleted; the canonical v0.2 workbook remains alongside v0.3.
 
 See [SECURITY.md](../../../SECURITY.md), [Security and Privacy](docs/security-and-privacy.md), [Repository Security Review](docs/repository-security-review.md), and [Access Control and Change Management](docs/access-control-and-change-management.md).
 
@@ -87,10 +89,9 @@ See [SECURITY.md](../../../SECURITY.md), [Security and Privacy](docs/security-an
 - [x] Publish the Excel starter workbook with synthetic demonstration data (v0.2).
 - [x] Activate and verify the default-branch ruleset; deletion and force-push protection are active.
 - [x] Verify and remove the duplicate workbook filename while preserving the canonical file.
-- [x] Create v0.3 candidate with an expanded dashboard, dropdown validations, and fictional scenarios.
-- [x] Recalculate and inspect dashboard formula outputs using LibreOffice; record the results in the validation report.
-- [ ] Upload the v0.3 workbook binary to the project directory and verify its GitHub download URL.
-- [ ] Update the portfolio-level README download link after the binary is published.
+- [x] Create, recalculate, and structurally validate workbook v0.3.
+- [x] Upload v0.3 to the project directory and verify its GitHub file entry.
+- [x] Update the portfolio-level README download link to v0.3.
 - [ ] Complete user acceptance testing and institutional review before operational use.
 - [ ] Consider automation only after access, privacy, backup, and security requirements are approved.
 
