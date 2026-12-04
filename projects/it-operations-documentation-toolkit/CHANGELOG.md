@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.2.2] — 2026-12-04
+
+### Added
+- Read-only GitHub repository security review with the observed ruleset enforcement state.
+- Access-control and change-management operating procedure.
+
+### Security findings
+- The `Protect Main Branch` ruleset exists but GitHub reports enforcement as `disabled`; manual activation is required.
+- The repository tree contains two workbook filenames pointing to the same blob. No file was deleted.
+- No penetration test or full account-security audit was performed.
+
 ## [0.2.1] — 2026-12-04
 
 ### Added
