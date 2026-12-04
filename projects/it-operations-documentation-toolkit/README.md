@@ -1,6 +1,6 @@
 # IT Operations Documentation Toolkit
 
-**Status:** In progress — documentation, templates, and Excel workbook v0.2 published  
+**Status:** In progress — documentation and templates published; Excel v0.2 published; v0.3 candidate validated locally and awaiting repository upload.  
 **Maintainer:** Amr Ramadan  
 **Focus:** IT service operations, asset governance, incident handling, preventive maintenance, and operational reporting.
 
@@ -37,16 +37,17 @@ This repository is a reference toolkit. It is **not** a ticketing system, CMDB, 
 | `docs/access-control-and-change-management.md` | Access model, direct-update workflow, and change-control procedure |
 | `docs/operational-metrics.md` | Definitions for operational KPIs |
 | `docs/excel-workbook-guide.md` | Excel workbook structure, usage, validation, and safe-use guidance |
+| `docs/v0.3-validation-report.md` | Local structural and formula-recalculation test results for the v0.3 candidate |
 
 ## 4. Excel workbook
 
-The current starter workbook is **v0.2**:
+The currently published workbook remains **v0.2** until the v0.3 candidate is uploaded and verified on GitHub:
 
 - **[Download IT Operations Toolkit v0.2 (Excel)](https://raw.githubusercontent.com/amrmramadanabohamza-ship-it/amr-ramadan-profile/main/projects/it-operations-documentation-toolkit/IT_Operations_Toolkit_v0.2.xlsx)**
 - [View workbook file on GitHub](https://github.com/amrmramadanabohamza-ship-it/amr-ramadan-profile/blob/main/projects/it-operations-documentation-toolkit/IT_Operations_Toolkit_v0.2.xlsx)
 - [Read the workbook guide](docs/excel-workbook-guide.md)
 
-The workbook contains fictional demonstration records only. It is a starter tracking aid, not a production ticketing system or secure database. Review the guide and security boundary before adapting it.
+The v0.3 candidate has been created and recalculated locally using LibreOffice. It contains fictional demonstration records only. It is not yet the repository's published workbook; see the [v0.3 validation report](docs/v0.3-validation-report.md).
 
 ## 5. Quick start
 
@@ -86,9 +87,11 @@ See [SECURITY.md](../../../SECURITY.md), [Security and Privacy](docs/security-an
 - [x] Publish the Excel starter workbook with synthetic demonstration data (v0.2).
 - [x] Activate and verify the default-branch ruleset; deletion and force-push protection are active.
 - [x] Verify and remove the duplicate workbook filename while preserving the canonical file.
-- [ ] Validate workbook formulas, chart recalculation, and workflow logic using a controlled fictional dataset in Excel or LibreOffice.
-- [ ] Prepare v0.3 improvements: clearer dashboard KPIs, average first-response and closure-time reporting, monthly reporting view, and stronger validation notes.
-- [ ] Update the versioned change log after each verified release.
+- [x] Create v0.3 candidate with an expanded dashboard, dropdown validations, and fictional scenarios.
+- [x] Recalculate and inspect dashboard formula outputs using LibreOffice; record the results in the validation report.
+- [ ] Upload the v0.3 workbook binary to the project directory and verify its GitHub download URL.
+- [ ] Update the portfolio-level README download link after the binary is published.
+- [ ] Complete user acceptance testing and institutional review before operational use.
 - [ ] Consider automation only after access, privacy, backup, and security requirements are approved.
 
 ## 9. Disclaimer
