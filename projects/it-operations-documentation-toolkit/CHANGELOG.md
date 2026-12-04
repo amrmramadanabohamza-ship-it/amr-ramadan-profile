@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.1] — 2026-12-04
+
+### Added
+- Published the Excel workbook `IT_Operations_Toolkit_v0.2.xlsx` in the project directory.
+- Added direct workbook download links to the project README and portfolio README.
+- Updated the project roadmap to reflect workbook publication.
+
+
 All notable project changes are documented here.
 
 ## [0.2.0] — 2026-12-04
