@@ -67,13 +67,28 @@ Do not include real user information, passwords, access tokens, device serials, 
 |---|---|
 | Public toolkit v0.3 UAT | User-accepted based on reported tests |
 | Academy-specific data model | Proposed; awaiting owner review |
-| Academy pilot workbook copy | Not yet created / validated |
+| Academy pilot workbook copy | Created as a separate local v0.1 file; user reports local operation and functional testing completed successfully with synthetic data. This is user-reported evidence, not an independently witnessed test or production-platform validation. |
 | Target platform | Unknown |
 | Identity and access configuration | Pending |
 | Backup and restore | Pending |
 | Retention and disposal | Pending |
 | Academy pilot UAT | Not started |
 | Production approval | NO-GO |
+
+
+
+## 8. Local workbook test result — 2026-12-04
+
+The academy-specific pilot workbook v0.1 was created as a separate local file, outside the public repository. The user confirmed that it was opened, operated, and tested successfully, with all attempted checks reported as satisfactory.
+
+**Recorded result:** PASS — local workbook operation and user-reported functional trial.
+
+**Evidence boundary:**
+- This result records the user's test confirmation; detailed test-by-test evidence and screenshots were not supplied.
+- It applies to the local synthetic-data workbook only.
+- It does not establish validation in the academy's eventual approved cloud/platform environment.
+- Access-control, external-sharing, backup/restore, retention/disposal, and institutional approval scenarios remain pending.
+- The workbook binary is not committed to this public repository.
 
 ## 7. Decision
 
