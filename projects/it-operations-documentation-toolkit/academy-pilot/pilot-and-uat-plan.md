@@ -72,12 +72,12 @@ Do not include real user information, passwords, access tokens, device serials, 
 | Identity and access configuration | Pending |
 | Backup and restore | Pending |
 | Retention and disposal | Pending |
-| Academy pilot UAT | Not started |
+| Academy pilot UAT (local workbook functional trial) | User-reported PASS; target-platform and institutional-control UAT remain pending |
 | Production approval | NO-GO |
 
 
 
-## 8. Local workbook test result — 2026-12-04
+## 7. Local workbook test result — 2026-12-04
 
 The academy-specific pilot workbook v0.1 was created as a separate local file, outside the public repository. The user confirmed that it was opened, operated, and tested successfully, with all attempted checks reported as satisfactory.
 
@@ -90,6 +90,6 @@ The academy-specific pilot workbook v0.1 was created as a separate local file, o
 - Access-control, external-sharing, backup/restore, retention/disposal, and institutional approval scenarios remain pending.
 - The workbook binary is not committed to this public repository.
 
-## 7. Decision
+## 8. Decision
 
 A successful workbook-only pilot does not authorize real data processing. Production use requires a separate written institutional approval based on the completed controls above.
