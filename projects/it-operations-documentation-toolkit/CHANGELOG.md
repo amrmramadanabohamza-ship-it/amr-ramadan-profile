@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.3.1] — 2026-12-04
+
+### User acceptance
+- Recorded completion of eight user acceptance test groups for workbook v0.3.
+- Recorded user acceptance based on the user's reported results.
+- Closed defect UAT-DEF-004 (Service Requests add-record operation) based on the user's confirmation that the issue was fixed and the function now works.
+- Clarified that the defect closure is user-confirmed; independent technical reproduction of the fix was not performed.
+
+### Documentation
+- Updated the validation report, Excel workbook guide, project README, and portfolio README to reflect UAT acceptance.
+- Kept institutional privacy, access-control, backup, retention, and operational review as separate prerequisites before real institutional data is entered.
+
 ## [0.3.0] — 2026-12-04
 
 ### Published
@@ -17,9 +29,8 @@
 - Recalculated formulas through LibreOffice and inspected cached dashboard values against the fictional demo records.
 
 ### Remaining limitations
-- User acceptance testing and institutional review remain pending.
 - No cross-version visual rendering test, security audit, or penetration test has been performed.
-- Do not treat this workbook as production-ready without local review and approval.
+- Institutional review remains necessary before operational use with real data.
 
 ## [0.2.3] — 2026-12-04
 
