@@ -23,6 +23,17 @@ A curated portfolio for documenting practical work, technical experiments, learn
 | Automation | Documented workflow automation experiments and reusable examples |
 | IT Management | Operational templates, service workflows, and technical documentation |
 
+## Featured Project
+
+### IT Operations Documentation Toolkit
+
+A practical, vendor-neutral toolkit for IT asset records, service requests, incident handling, preventive maintenance, and operational reporting.
+
+- [Open project documentation](projects/it-operations-documentation-toolkit/README.md)
+- [Download the Excel workbook v0.2](https://raw.githubusercontent.com/amrmramadanabohamza-ship-it/amr-ramadan-profile/main/projects/it-operations-documentation-toolkit/IT_Operations_Toolkit_v0.2.xlsx)
+
+The workbook uses fictional demonstration data only. This project is in progress; the workbook and templates require local validation before operational adoption.
+
 ## Project Status
 
 - **Completed:** Implemented and documented with evidence.
