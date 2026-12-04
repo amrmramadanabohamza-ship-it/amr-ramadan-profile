@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.3.2] — 2026-12-04
+
+### Added
+- Added an operational-readiness checklist covering governance, data classification, approved storage, access control, backup and recovery, retention, workflow, spreadsheet controls, and incident response.
+- Added a readiness decision rule: no real institutional data until applicable gates are evidenced and authorized institutional owners approve the intended use.
+- Linked the checklist from the project README and roadmap.
+
+### Scope
+- Documentation only. No workbook binary, institutional data, or operational settings were changed.
+- All readiness gates remain pending until reviewed and approved by the institution.
+
 ## [0.3.1] — 2026-12-04
 
 ### User acceptance
