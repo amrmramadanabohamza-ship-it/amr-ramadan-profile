@@ -11,13 +11,13 @@ Professional portfolio showcasing my work, technical interests, learning journey
 ### [IT Operations Documentation Toolkit (v1.0)](./projects/it-operations-documentation-toolkit)
 Practical templates, SOP structures, and operational documentation frameworks designed to standardize IT support, asset tracking, and service continuity in educational and organizational environments.
 
-### [Educational Technology Resource Hub (v1.0)](./projects/educational-technology-resource-hub)
+### [Educational Technology Resource Hub (v1.0)](./educational-technology-resource-hub)
 A practical collection of digital-learning guides, smart classroom workflows (including ActivInspire), responsible AI classroom frameworks, and teacher training checklists.
 
-### [Microsoft Foundry Agent Learning Lab (v1.0)](./projects/microsoft-foundry-agent-learning-lab)
+### [Microsoft Foundry Agent Learning Lab (v1.0)](./microsoft-foundry-agent-learning-lab)
 A scoped learning lab featuring an Educational IT Support Triage Agent specification, behavioral guardrails, JSON escalation format, and evaluation scenarios.
 
-### [Workflow Automation Demonstrator (v1.0)](./projects/workflow-automation-demonstrator)
+### [Workflow Automation Demonstrator (v1.0)](./workflow-automation-demonstrator)
 A zero-dependency Python workflow automation script that ingests sample IT support tickets from CSV, applies deterministic triage rules, and outputs routed JSON plus a Markdown summary report.
 
 ## Portfolio Areas
