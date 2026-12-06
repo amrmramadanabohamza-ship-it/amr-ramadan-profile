@@ -14,6 +14,9 @@ Practical templates, SOP structures, and operational documentation frameworks de
 ### [Educational Technology Resource Hub (v1.0)](./projects/educational-technology-resource-hub)
 A practical collection of digital-learning guides, smart classroom workflows (including ActivInspire), responsible AI classroom frameworks, and teacher training checklists.
 
+### [Microsoft Foundry Agent Learning Lab (v1.0)](./projects/microsoft-foundry-agent-learning-lab)
+A scoped learning lab featuring an Educational IT Support Triage Agent specification, behavioral guardrails, JSON escalation format, and evaluation scenarios.
+
 ## Portfolio Areas
 
 | Focus Area | Scope |
@@ -34,9 +37,6 @@ A practical collection of digital-learning guides, smart classroom workflows (in
 
 ## Upcoming Roadmap
 
-The following initiatives are currently in planning and early exploration:
-
-* **Microsoft Foundry Agent Learning Lab** *(Planned)*
 * **Workflow Automation Demonstrator** *(Planned)*
 
 ## Connect
