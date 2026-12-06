@@ -8,7 +8,7 @@ Professional portfolio showcasing my work, technical interests, learning journey
 
 ## Active Projects
 
-### [IT Operations Documentation Toolkit (v0.3)](./projects/it-operations-documentation-toolkit)
+### [IT Operations Documentation Toolkit (v1.0)](./projects/it-operations-documentation-toolkit)
 Practical templates, SOP structures, and operational documentation frameworks designed to standardize IT support, asset tracking, and service continuity in educational and organizational environments.
 
 ### [Educational Technology Resource Hub (v1.0)](./projects/educational-technology-resource-hub)
