@@ -1,0 +1,9 @@
+ticket_id,submitted_at,location,category,description,status
+TKT-101,2026-11-10 08:15,Room 204,Classroom AV,Interactive smartboard touch is unresponsive to pen input,Open
+TKT-102,2026-11-10 08:30,Exam Control Hall,Classroom AV,Projector display lost signal 15 minutes before scheduled exam,Open
+TKT-103,2026-11-10 09:00,Faculty Office 12,Account Access,Instructor locked out of institutional email after password change,Open
+TKT-104,2026-11-10 09:20,Computer Lab B,Network,Wi-Fi access point dropping connections for 12 student workstations,Open
+TKT-105,2026-11-10 10:05,Library Hall,Software,ActivInspire needs license activation on podium PC,Open
+TKT-106,2026-11-10 10:40,Room 108,Classroom AV,No audio output from ceiling speakers during presentation,Open
+TKT-107,2026-11-10 11:15,Admin Building,Hardware,Shared network printer paper jam and offline status,Open
+TKT-108,2026-11-10 11:45,Computer Lab A,Software,Request to install Python 3.12 and VS Code for coding workshop,Open

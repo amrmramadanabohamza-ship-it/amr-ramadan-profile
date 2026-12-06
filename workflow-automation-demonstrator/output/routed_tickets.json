@@ -1,0 +1,82 @@
+[
+  {
+    "ticket_id": "TKT-101",
+    "submitted_at": "2026-11-10 08:15",
+    "location": "Room 204",
+    "category": "Classroom AV",
+    "priority": "Medium",
+    "assigned_queue": "Classroom AV & Smartboards",
+    "description": "Interactive smartboard touch is unresponsive to pen input",
+    "status": "Open"
+  },
+  {
+    "ticket_id": "TKT-102",
+    "submitted_at": "2026-11-10 08:30",
+    "location": "Exam Control Hall",
+    "category": "Classroom AV",
+    "priority": "High",
+    "assigned_queue": "Classroom AV & Smartboards",
+    "description": "Projector display lost signal 15 minutes before scheduled exam",
+    "status": "Open"
+  },
+  {
+    "ticket_id": "TKT-103",
+    "submitted_at": "2026-11-10 09:00",
+    "location": "Faculty Office 12",
+    "category": "Account Access",
+    "priority": "High",
+    "assigned_queue": "Identity & Access",
+    "description": "Instructor locked out of institutional email after password change",
+    "status": "Open"
+  },
+  {
+    "ticket_id": "TKT-104",
+    "submitted_at": "2026-11-10 09:20",
+    "location": "Computer Lab B",
+    "category": "Network",
+    "priority": "High",
+    "assigned_queue": "Network & Infrastructure",
+    "description": "Wi-Fi access point dropping connections for 12 student workstations",
+    "status": "Open"
+  },
+  {
+    "ticket_id": "TKT-105",
+    "submitted_at": "2026-11-10 10:05",
+    "location": "Library Hall",
+    "category": "Software",
+    "priority": "Normal",
+    "assigned_queue": "Software & Lab Provisioning",
+    "description": "ActivInspire needs license activation on podium PC",
+    "status": "Open"
+  },
+  {
+    "ticket_id": "TKT-106",
+    "submitted_at": "2026-11-10 10:40",
+    "location": "Room 108",
+    "category": "Classroom AV",
+    "priority": "Medium",
+    "assigned_queue": "Classroom AV & Smartboards",
+    "description": "No audio output from ceiling speakers during presentation",
+    "status": "Open"
+  },
+  {
+    "ticket_id": "TKT-107",
+    "submitted_at": "2026-11-10 11:15",
+    "location": "Admin Building",
+    "category": "Hardware",
+    "priority": "Normal",
+    "assigned_queue": "Hardware & Peripherals",
+    "description": "Shared network printer paper jam and offline status",
+    "status": "Open"
+  },
+  {
+    "ticket_id": "TKT-108",
+    "submitted_at": "2026-11-10 11:45",
+    "location": "Computer Lab A",
+    "category": "Software",
+    "priority": "Normal",
+    "assigned_queue": "Software & Lab Provisioning",
+    "description": "Request to install Python 3.12 and VS Code for coding workshop",
+    "status": "Open"
+  }
+]
