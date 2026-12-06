@@ -189,13 +189,6 @@
       margin-top: 30px;
     }
 
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 18px;
-      margin-top: 18px;
-    }
-
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -210,7 +203,6 @@
     }
 
     .featured-card {
-      margin-top: 28px;
       border-color: rgba(66, 213, 232, .35);
     }
 
@@ -324,12 +316,6 @@
 
     .footer-links a {
       color: var(--accent);
-    }
-
-    @media (max-width: 860px) {
-      .grid-3 {
-        grid-template-columns: 1fr;
-      }
     }
 
     @media (max-width: 700px) {
@@ -517,35 +503,47 @@
         Practical documentation, toolkits, and technical initiatives currently active in the repository.
       </p>
 
-      <article class="card featured-card">
-        <h3>IT Operations Documentation Toolkit</h3>
-        <p>
-          Reusable templates for IT service requests, asset records, incident logs, and operational
-          procedures designed to standardize IT support and service continuity.
-        </p>
-        <div class="card-footer">
-          <span class="status">ACTIVE · v0.3</span>
-          <a class="card-link"
-             href="https://github.com/amrmramadanabohamza-ship-it/amr-ramadan-profile/tree/main/projects/it-operations-documentation-toolkit"
-             target="_blank" rel="noopener noreferrer">
-            View Toolkit on GitHub →
-          </a>
-        </div>
-      </article>
+      <div class="grid">
+
+        <article class="card featured-card">
+          <h3>IT Operations Documentation Toolkit</h3>
+          <p>
+            Reusable templates for IT service requests, asset records, incident logs, and operational
+            procedures designed to standardize IT support and service continuity.
+          </p>
+          <div class="card-footer">
+            <span class="status">ACTIVE · v0.3</span>
+            <a class="card-link"
+               href="https://github.com/amrmramadanabohamza-ship-it/amr-ramadan-profile/tree/main/projects/it-operations-documentation-toolkit"
+               target="_blank" rel="noopener noreferrer">
+              View Toolkit on GitHub →
+            </a>
+          </div>
+        </article>
+
+        <article class="card featured-card">
+          <h3>Educational Technology Resource Hub</h3>
+          <p>
+            Practical guides for smart classrooms and ActivInspire, teacher training workshop
+            checklists, and a responsible AI framework for educators.
+          </p>
+          <div class="card-footer">
+            <span class="status">ACTIVE · v1.0</span>
+            <a class="card-link"
+               href="https://github.com/amrmramadanabohamza-ship-it/amr-ramadan-profile/tree/main/projects/educational-technology-resource-hub"
+               target="_blank" rel="noopener noreferrer">
+              View Hub on GitHub →
+            </a>
+          </div>
+        </article>
+
+      </div>
 
       <h3 class="subsection-title">
         Upcoming <span>Roadmap</span>
       </h3>
 
-      <div class="grid-3">
-
-        <article class="card roadmap-card">
-          <h3>Educational Technology Resource Hub</h3>
-          <p>
-            A documented collection of practical digital-learning guides and classroom workflows.
-          </p>
-          <div class="status-planned">PLANNED</div>
-        </article>
+      <div class="grid">
 
         <article class="card roadmap-card">
           <h3>Microsoft Foundry Agent Learning Lab</h3>
