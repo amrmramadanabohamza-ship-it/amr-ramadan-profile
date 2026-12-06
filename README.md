@@ -1,108 +1,57 @@
-# Amr Ramadan — Technical Portfolio
+# amr-ramadan-profile
 
-**IT & Digital Learning Manager | IT Manager • Digital Trainer • Coding Mentor**
+صفحة شخصية مهنية ثابتة لـ Amr Ramadan، مدير تكنولوجيا معلومات ومدرّب رقمي ومرشد برمجة. الصفحة ملف HTML واحد (`index.html`) بلا خطوة بناء ولا مكتبات خارجية.
 
-A curated portfolio for documenting practical work, technical experiments, learning projects, and resources related to IT management, digital transformation, artificial intelligence, and digital learning.
+## الغرض
 
-> **Portfolio integrity:** This repository distinguishes completed projects from work in progress and planned learning. A topic or idea is not presented as a delivered solution unless there is implementation evidence and documentation.
+ملف تعريفي يعرض للزائر الخبرة المهنية والمشاريع والمؤهلات والمهارات وطرق التواصل.
 
-## Professional Background
+## محتوى الصفحة
 
-- **Current role:** IT Manager — Future Academy for Science and Technology, Mansoura, Egypt (2024–Present).
-- **Previous experience:** Technology Development Department — Manar Al-Elm Private Schools, Dekernes, Egypt (2011–2020): computer and interactive smart-board maintenance; teacher training on interactive boards and ActivInspire; examination control and grade recording for the preparatory stage; and responsibility for the Manahil Al-Maarefa Hall.
-- **Previous role:** Government E-Tendering & Procurement Coordinator — Khayrat Muscat Trading Company, Oman (2021–2023).
-- **Education:** Bachelor's Degree in Management Information Systems (MIS), Delta University for Science and Technology.
+- **القائمة العلوية:** About، Experience، Projects، Credentials، Skills، Contact.
+- **الواجهة الرئيسية:** الاسم والمسمى الوظيفي، وزر يقود إلى قسم المشاريع، وزر إلى LinkedIn.
+- **About:** نبذة مختصرة عن الخلفية المهنية والاهتمامات.
+- **Experience:** ثلاث محطات مهنية مع فتراتها.
+- **Projects:** أربعة مشاريع، وكل بطاقة تحمل حالة المشروع. مشروع أدوات توثيق عمليات تقنية المعلومات متاح بإصدار v0.3، والمشاريع الثلاثة الأخرى مخططة.
+- **Credentials:** المؤهل الجامعي وقائمة بالشهادات والإنجازات المذكورة.
+- **Skills:** مجالات التعلم والتطوير المذكورة في الصفحة.
+- **Contact:** روابط LinkedIn وGitHub.
 
-## Portfolio Areas
+## التشغيل
 
-| Area | What will be documented |
-|---|---|
-| Artificial Intelligence | AI agent experiments, generative AI workflows, and AI-assisted development |
-| Digital Transformation | Practical process-improvement concepts and institutional digital workflows |
-| Educational Technology | Learning resources, digital teaching workflows, and LMS-related guides |
-| Automation | Documented workflow automation experiments and reusable examples |
-| IT Management | Operational templates, service workflows, and technical documentation |
+1. نزّل الملف `index.html` أو انسخ المستودع.
+2. افتح الملف في أي متصفح حديث.
 
-## Featured Project
+لا يحتاج الأمر إلى تثبيت أو خادم أو حزم.
 
-### IT Operations Documentation Toolkit
+## التعديل
 
-A practical, vendor-neutral toolkit for IT asset records, service requests, incident handling, preventive maintenance, and operational reporting.
+- كل المحتوى موجود داخل `index.html`، في أقسام لها المعرّفات: `about` و`experience` و`projects` و`credentials` و`skills` و`contact`.
+- ألوان الصفحة معرّفة كمتغيرات CSS في كتلة `:root` داخل وسم `<style>`.
+- عند تغيير حالة مشروع، عدّل نص الحالة داخل بطاقته في قسم `projects`.
+- تحتوي الصفحة على سياسة أمان محتوى (Content-Security-Policy) تمنع تنفيذ السكربتات والموارد الخارجية. إذا أُضيف JavaScript لاحقًا، يجب تعديل هذه السياسة أولًا.
 
-- [Open project documentation](projects/it-operations-documentation-toolkit/README.md)
-- [Download the Excel workbook v0.3](https://raw.githubusercontent.com/amrmramadanabohamza-ship-it/amr-ramadan-profile/main/projects/it-operations-documentation-toolkit/IT_Operations_Toolkit_v0.3.xlsx)
-- [View workbook v0.3 on GitHub](projects/it-operations-documentation-toolkit/IT_Operations_Toolkit_v0.3.xlsx)
+## النشر
 
-Version 0.3 passed local structural and formula-recalculation checks and user acceptance testing based on the user's reported results. Institutional privacy, access-control, backup, retention, and process review remain necessary before operational adoption with real data.
+الصفحة ملف ثابت، ويمكن نشرها عبر GitHub Pages إذا كانت مفعّلة لهذا المستودع.
 
-## Project Status
+## محتويات أخرى في المستودع
 
-- **Completed:** Implemented and documented with evidence.
-- **In progress:** Work has started; scope and current progress are documented.
-- **Planned:** A learning or implementation target that has not yet been built.
-
-No project is classified as completed until its files, implementation, and documentation are available in this repository.
-
-## Proposed Repository Structure
-
-```text
-amr-ramadan-profile/
-├── README.md
-├── projects/
-│   ├── artificial-intelligence/
-│   ├── digital-transformation/
-│   ├── educational-technology/
-│   └── automation/
-├── learning/
-│   ├── microsoft-foundry/
-│   ├── cloud-computing/
-│   └── devops/
-└── resources/
-    └── useful-tools.md
-```
-
-Directories will be populated as real work is created and documented; this outline does not imply that projects already exist.
-
-## Initial Practical Project Roadmap
-
-These are proposed starting points, not completed projects:
-
-1. **IT Operations Documentation Toolkit** — create reusable, non-sensitive templates for IT service requests, asset records, incident logs, and operational procedures.
-2. **Educational Technology Resource Hub** — build a documented collection of practical digital-learning guides and classroom workflows.
-3. **Microsoft Foundry Agent Learning Lab** — follow a small, clearly scoped learning exercise for an AI agent, document setup and behavior, and publish only safe sample materials.
-4. **Workflow Automation Demonstrator** — implement a small automation with sample data, explain the workflow, and document limitations.
-
-Each project should include:
-
-- Problem statement and intended users
-- Scope and project status
-- Tools and technologies actually used
-- Architecture or workflow explanation
-- Setup and run instructions, where applicable
-- Screenshots or test evidence
-- Limitations, security considerations, and next steps
-
-## Credentials & Highlights
-
-- Microsoft Applied Skills — *Get started developing agents in Microsoft Foundry* (November 15, 2026).
-- Canva Design School — *AI Essentials 2026* (Certificate of Completion).
-- Canva Design School — *AI in the Classroom* (Certificate of Completion).
-- Microsoft Imagine Cup 2009 — Finalist.
-- University Hackathon — Participant.
-
-Credential records will be expanded with verification links or supporting evidence when available. The Microsoft Innovative Educator item is held back from this list until its exact credential type is confirmed from the original record.
-
-## Learning Areas
-
-Artificial Intelligence • Generative AI • AI Agents • Microsoft Foundry • Cloud Computing • Cybersecurity • DevOps & Automation • IBM Z • AI-Assisted Development • Digital Learning
-
-These are learning and development areas; they should not be interpreted as proof of advanced professional experience in each subject.
-
-## Connect
-
-- **LinkedIn:** [Amr Ramadan](https://www.linkedin.com/in/amr-mramadan-662524450)
-- **GitHub Profile:** [amrmramadanabohamza-ship-it](https://github.com/amrmramadanabohamza-ship-it)
+- `SECURITY.md`: سياسة الإبلاغ عن الثغرات.
+- `projects/it-operations-documentation-toolkit/`: مشروع منفصل يضم README وCHANGELOG وملفي Excel للإصدارين 0.2 و0.3، ومجلدات `academy-pilot` و`docs` و`templates`. هذا المجلد موثّق في ملفه الخاص، ولم يُشرح هنا.
 
 ---
 
-*Continuous Learning. Practical Innovation. Meaningful Digital Impact.*
+# amr-ramadan-profile (English, short)
+
+A static one-page professional profile by Amr Ramadan, IT manager and digital learning trainer. The whole site is a single `index.html` file with no build step and no dependencies.
+
+**What it shows:** About, Experience, Projects (four items: the IT operations documentation toolkit is available as v0.3, the other three are planned), Credentials, Skills, and Contact links.
+
+**Run it:** open `index.html` in any modern browser.
+
+**Edit it:** content sits in the sections with ids `about`, `experience`, `projects`, `credentials`, `skills` and `contact`. Colours are CSS variables in `:root`. The page sets a Content-Security-Policy that blocks scripts, so JavaScript needs that policy changed first.
+
+**Publish it:** it can be served from GitHub Pages if Pages is enabled for this repository.
+
+**Related project:** `projects/it-operations-documentation-toolkit/` has its own README.
