@@ -1,0 +1,4 @@
+asset_id,asset_type,brand_model,serial_number,assigned_location,assigned_to,status,last_checked
+AST-001,Interactive Smartboard,Promethean ActivBoard 78,[Sample-SN-001],Room 204,Classroom AV Pool,Active,2026-11-01
+AST-002,Desktop Workstation,Dell OptiPlex 7010,[Sample-SN-002],Computer Lab A,Lab Coordinator,Active,2026-11-01
+AST-003,Network Printer,HP LaserJet Pro MFP,[Sample-SN-003],Admin Building,Admin Support,Active,2026-11-01
