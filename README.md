@@ -2,15 +2,17 @@
 
 **IT & Digital Learning Manager | Digital Trainer | Coding Mentor**
 
-🌐 **Live Portfolio:** [amrmram[invalid URL]](https://amrmramadanabohamza-ship-it.github.io/amr-ramadan-profile/)
+🌐 **Live Portfolio:** [amrmramadanabohamza-ship-it.github.io/amr-ramadan-profile](https://amrmramadanabohamza-ship-it.github.io/amr-ramadan-profile/)
 
 Professional portfolio showcasing my work, technical interests, learning journey, and projects in **IT Management**, **Digital Transformation**, **Artificial Intelligence**, and **Digital Learning**.
 
-## Featured Active Project
+## Active Projects
 
 ### [IT Operations Documentation Toolkit (v0.3)](./projects/it-operations-documentation-toolkit)
-
 Practical templates, SOP structures, and operational documentation frameworks designed to standardize IT support, asset tracking, and service continuity in educational and organizational environments.
+
+### [Educational Technology Resource Hub (v1.0)](./projects/educational-technology-resource-hub)
+A practical collection of digital-learning guides, smart classroom workflows (including ActivInspire), responsible AI classroom frameworks, and teacher training checklists.
 
 ## Portfolio Areas
 
@@ -34,7 +36,6 @@ Practical templates, SOP structures, and operational documentation frameworks de
 
 The following initiatives are currently in planning and early exploration:
 
-* **Educational Technology Resource Hub** *(Planned)*
 * **Microsoft Foundry Agent Learning Lab** *(Planned)*
 * **Workflow Automation Demonstrator** *(Planned)*
 
@@ -42,4 +43,4 @@ The following initiatives are currently in planning and early exploration:
 
 * **GitHub Profile:** [@amrmramadanabohamza-ship-it](https://github.com/amrmramadanabohamza-ship-it)
 * **LinkedIn:** [linkedin.com/in/amr-mramadan-662524450](https://www.linkedin.com/in/amr-mramadan-662524450)
-* **Security Policy:** See [[invalid URL]](./SECURITY.md)
+* **Security Policy:** See [SECURITY.md](./SECURITY.md)
