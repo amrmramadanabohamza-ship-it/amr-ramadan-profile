@@ -17,6 +17,9 @@ A practical collection of digital-learning guides, smart classroom workflows (in
 ### [Microsoft Foundry Agent Learning Lab (v1.0)](./projects/microsoft-foundry-agent-learning-lab)
 A scoped learning lab featuring an Educational IT Support Triage Agent specification, behavioral guardrails, JSON escalation format, and evaluation scenarios.
 
+### [Workflow Automation Demonstrator (v1.0)](./projects/workflow-automation-demonstrator)
+A zero-dependency Python workflow automation script that ingests sample IT support tickets from CSV, applies deterministic triage rules, and outputs routed JSON plus a Markdown summary report.
+
 ## Portfolio Areas
 
 | Focus Area | Scope |
@@ -34,10 +37,6 @@ A scoped learning lab featuring an Educational IT Support Triage Agent specifica
 * **Technology Development Department** — *Manar Al-Elm Private Schools, Dekernes, Egypt* (`2011 – 2020`)
 
 **Education:** Bachelor's Degree in Management Information Systems (MIS), Delta University for Science and Technology.
-
-## Upcoming Roadmap
-
-* **Workflow Automation Demonstrator** *(Planned)*
 
 ## Connect
 
