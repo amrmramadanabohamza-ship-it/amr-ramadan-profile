@@ -189,6 +189,13 @@
       margin-top: 30px;
     }
 
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -204,6 +211,9 @@
 
     .featured-card {
       border-color: rgba(66, 213, 232, .35);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
     }
 
     .roadmap-card {
@@ -316,6 +326,12 @@
 
     .footer-links a {
       color: var(--accent);
+    }
+
+    @media (max-width: 900px) {
+      .grid-3 {
+        grid-template-columns: 1fr;
+      }
     }
 
     @media (max-width: 700px) {
@@ -503,36 +519,58 @@
         Practical documentation, toolkits, and technical initiatives currently active in the repository.
       </p>
 
-      <div class="grid">
+      <div class="grid-3">
 
         <article class="card featured-card">
-          <h3>IT Operations Documentation Toolkit</h3>
-          <p>
-            Reusable templates for IT service requests, asset records, incident logs, and operational
-            procedures designed to standardize IT support and service continuity.
-          </p>
+          <div>
+            <h3>IT Operations Documentation Toolkit</h3>
+            <p>
+              Reusable templates for IT service requests, asset records, incident logs, and operational
+              procedures designed to standardize IT support and service continuity.
+            </p>
+          </div>
           <div class="card-footer">
             <span class="status">ACTIVE · v0.3</span>
             <a class="card-link"
                href="https://github.com/amrmramadanabohamza-ship-it/amr-ramadan-profile/tree/main/projects/it-operations-documentation-toolkit"
                target="_blank" rel="noopener noreferrer">
-              View Toolkit on GitHub →
+              View on GitHub →
             </a>
           </div>
         </article>
 
         <article class="card featured-card">
-          <h3>Educational Technology Resource Hub</h3>
-          <p>
-            Practical guides for smart classrooms and ActivInspire, teacher training workshop
-            checklists, and a responsible AI framework for educators.
-          </p>
+          <div>
+            <h3>Educational Technology Resource Hub</h3>
+            <p>
+              Practical guides for smart classrooms and ActivInspire, teacher training workshop
+              checklists, and a responsible AI framework for educators.
+            </p>
+          </div>
           <div class="card-footer">
             <span class="status">ACTIVE · v1.0</span>
             <a class="card-link"
                href="https://github.com/amrmramadanabohamza-ship-it/amr-ramadan-profile/tree/main/projects/educational-technology-resource-hub"
                target="_blank" rel="noopener noreferrer">
-              View Hub on GitHub →
+              View on GitHub →
+            </a>
+          </div>
+        </article>
+
+        <article class="card featured-card">
+          <div>
+            <h3>Microsoft Foundry Agent Learning Lab</h3>
+            <p>
+              A scoped learning lab featuring an Educational IT Support Triage Agent spec,
+              guardrails, JSON escalation format, and evaluation test scenarios.
+            </p>
+          </div>
+          <div class="card-footer">
+            <span class="status">ACTIVE · v1.0</span>
+            <a class="card-link"
+               href="https://github.com/amrmramadanabohamza-ship-it/amr-ramadan-profile/tree/main/projects/microsoft-foundry-agent-learning-lab"
+               target="_blank" rel="noopener noreferrer">
+              View on GitHub →
             </a>
           </div>
         </article>
@@ -543,25 +581,13 @@
         Upcoming <span>Roadmap</span>
       </h3>
 
-      <div class="grid">
-
-        <article class="card roadmap-card">
-          <h3>Microsoft Foundry Agent Learning Lab</h3>
-          <p>
-            A scoped learning exercise exploring AI agent setup, behavior, and documentation.
-          </p>
-          <div class="status-planned">PLANNED</div>
-        </article>
-
-        <article class="card roadmap-card">
-          <h3>Workflow Automation Demonstrator</h3>
-          <p>
-            A practical automation experiment using sample data and documented workflows.
-          </p>
-          <div class="status-planned">PLANNED</div>
-        </article>
-
-      </div>
+      <article class="card roadmap-card">
+        <h3>Workflow Automation Demonstrator</h3>
+        <p>
+          A practical automation experiment using sample data and documented workflows.
+        </p>
+        <div class="status-planned">PLANNED</div>
+      </article>
     </div>
   </section>
 
